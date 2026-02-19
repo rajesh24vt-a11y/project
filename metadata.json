@@ -1,0 +1,5 @@
+{
+  "name": "COVID-19 Data Analyst",
+  "description": "A technical dashboard for COVID-19 data analysis, featuring real-time statistics, country-level insights, and automated Python code generation for data science tasks.",
+  "requestFramePermissions": []
+}
